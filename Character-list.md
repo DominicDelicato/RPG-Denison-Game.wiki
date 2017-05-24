@@ -1,1 +1,2 @@
-# This page will involve the Characters are in the game
+Welcome to the Character list
+
