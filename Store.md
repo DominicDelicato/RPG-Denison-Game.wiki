@@ -16,13 +16,13 @@ God sword  ---------  $800 Attack power: + 100
 
 Armor
 
-Adventure suit －－－－ $150
+Adventure suit －－－－ $150 Defense: + 50
 
-Iron armor --------- $300
+Iron armor --------- $300   Defense: + 150
 
-Hercules helmet ----- $600
+Hercules helmet ----- $600  Defense: + 300
 
-God's armor -------  $850
+God's armor -------  $850   Defense: + 500
 
 
 
@@ -44,6 +44,6 @@ Treatment of syrup ------- $200
 
 Hide weapons or armor
 
-Lucky goddess necklace
+Lucky goddess necklace   Defense: + 550
 
-Pluto Sword
+Pluto Sword              Attack power: +150
