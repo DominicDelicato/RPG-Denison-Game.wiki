@@ -28,17 +28,17 @@ God's armor -------  $850   Defense: + 500
 
 Props
 
-General packs ------ $50
+General packs ------ $50 Restore 50% of blood
 
-Common syrup ------- $100
+Common syrup ------- $100 Reply 50% magic
 
-Advanced kits -------- $350
+Advanced kits -------- $350 Restore 100% of blood
 
-Advanced Potion -------- $450
+Advanced Potion -------- $450 Reply 100% magic
 
-God medicine   ----------  $550
+God medicine   ----------  $550 Reply all the magic and blood and Remove all the negative state
 
-Treatment of syrup ------- $200
+Treatment of syrup ------- $200 Remove all the negative state
 
 
 
