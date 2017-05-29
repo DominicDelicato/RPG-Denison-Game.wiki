@@ -1,1 +1,0 @@
-This is the different pages that we have where your able to look at the different content about our game
