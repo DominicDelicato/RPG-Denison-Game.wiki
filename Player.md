@@ -1,0 +1,1 @@
+You are a player who's name is **Gondor**, Gonrdor comes from a small village and his village was just attacked by a Dragon. He lost everything but he swore to the towns people that he will avenged them and slay the dragon. He goes throw different sections on the map fighting monsters and collecting money.  
