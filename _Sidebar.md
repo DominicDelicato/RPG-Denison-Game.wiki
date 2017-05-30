@@ -10,3 +10,5 @@
 
 [items](https://github.com/DominicDelicato/RPG-Denison-Game/wiki/Store/_edit)
 
+[Final Boss](https://github.com/DominicDelicato/RPG-Denison-Game/wiki/Final-Boss/_edit)
+
