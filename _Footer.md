@@ -1,7 +1,7 @@
-Main Characters Name: Mr.G
+Main Characters Name: Gondor
 
 npc's (non playable characters):
 
 Hostile npc's: Goblin, Bandit, 
 
-Bosses: Suvann
+Bosses: Dragon
