@@ -1,4 +1,4 @@
-**level one**:
+**First Floor**:
 
 Name: Slime
 
@@ -10,7 +10,7 @@ Defense: 0
 
 Drop gold coins: 10-20
 
-**Second floor**:
+**Second Floor**:
 
 Name: zombie
 
@@ -22,7 +22,7 @@ Defense: 10
 
 Drop gold coins: 50 - 80
 
-**the third floor**:
+**Third Floor**:
 
 Name: Assassin
 
@@ -34,7 +34,7 @@ Defense: 20
 
 Drop gold coins: 100 - 150
 
-** The fourth layer **:
+**Fourth Floor**:
 
 Name: magic soldier
 
@@ -46,7 +46,7 @@ Defense: 50
 
 Drop gold coins: 200 - 250
 
-** fifth layer **:
+**Fifth Floor**:
 
 Name: giant magic
 
